@@ -1,1 +1,1 @@
-DROP SCHEMA IF EXISTS dev.default_staging;
+DROP TABLE IF EXISTS dev.default.skill_categories;
